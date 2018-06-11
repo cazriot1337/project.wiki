@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <title>My Blog</title>
+    <title> My Blog </title>
   </head>
   <body>
     <div id=“header”>
